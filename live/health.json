@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T08:36:28Z",
+  "generated_at_utc": "2026-12-02T14:57:55Z",
   "config": {
     "candidates": "/tmp/live-candidates",
     "limit": 0,
@@ -14,7 +14,7 @@
     "channels": 18,
     "urls": 216,
     "checked": 216,
-    "passed": 41,
+    "passed": 48,
     "fallback": 18
   },
   "channels": {
@@ -23,81 +23,81 @@
       "selected": [
         {
           "channel": "cctv1",
-          "url": "http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8",
-          "score": 95,
+          "url": "http://101.66.194.188:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8983.0,
-          "segments_ok": 1,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              95.1,
-              113.2,
-              87.6
-            ],
-            "lum_mean": 104.9,
-            "lum_std": 63.8,
-            "quant_colors": 160,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:14:38Z",
-          "elapsed_sec": 30.37
-        },
-        {
-          "channel": "cctv1",
-          "url": "http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1",
-          "score": 83,
-          "decode_errors": 0,
-          "resolution": "720x480",
-          "bitrate_kbps": 3109.0,
+          "bitrate_kbps": 8634.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              172.3,
-              137.6,
-              134.8
+              37.4,
+              46.7,
+              71.4
             ],
-            "lum_mean": 147.6,
-            "lum_std": 51.3,
-            "quant_colors": 710,
+            "lum_mean": 46.8,
+            "lum_std": 22.6,
+            "quant_colors": 131,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:15:08Z",
-          "elapsed_sec": 21.49
+          "checked_at_utc": "2026-12-02T14:46:03Z",
+          "elapsed_sec": 23.38
         },
         {
           "channel": "cctv1",
-          "url": "http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 68,
-          "decode_errors": 3,
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=rthk33",
+          "score": 100,
+          "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8925.0,
+          "bitrate_kbps": 4211.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              93.0,
-              110.2,
-              85.4
+              46.1,
+              62.3,
+              91.8
             ],
-            "lum_mean": 102.2,
-            "lum_std": 64.5,
-            "quant_colors": 171,
+            "lum_mean": 60.8,
+            "lum_std": 27.4,
+            "quant_colors": 167,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:14:38Z",
-          "elapsed_sec": 9.16
+          "checked_at_utc": "2026-12-02T14:46:04Z",
+          "elapsed_sec": 5.6
+        },
+        {
+          "channel": "cctv1",
+          "url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk33",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 4211.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              46.1,
+              62.3,
+              91.8
+            ],
+            "lum_mean": 60.8,
+            "lum_std": 27.4,
+            "quant_colors": 167,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:46:09Z",
+          "elapsed_sec": 4.21
         }
       ],
       "fallback": [
@@ -116,46 +116,46 @@
           "error_kind": "dead"
         },
         {
+          "url": "http://69.30.245.50/live/cctv1.m3u8",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv1hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv1hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://198.204.240.250:82/live/cctv1.m3u8",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv1hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
           "url": "http://198.204.228.26/live/cctv1hd.m3u8",
           "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
-          "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8",
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
-        },
-        {
-          "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
-          "score": 0,
-          "error": "seg0:too_small(170)",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://173.208.234.146/live/cctv1.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv",
-          "score": 35,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
         }
       ]
     },
@@ -185,8 +185,8 @@
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:15:08Z",
-          "elapsed_sec": 17.53
+          "checked_at_utc": "2026-12-02T14:46:11Z",
+          "elapsed_sec": 28.59
         },
         {
           "channel": "cctv2",
@@ -194,25 +194,25 @@
           "score": 96,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 2906.0,
+          "bitrate_kbps": 3491.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              177.8,
-              190.0,
-              197.8
+              65.3,
+              65.1,
+              66.5
             ],
-            "lum_mean": 187.3,
-            "lum_std": 72.9,
-            "quant_colors": 249,
+            "lum_mean": 65.3,
+            "lum_std": 32.1,
+            "quant_colors": 82,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:15:35Z",
-          "elapsed_sec": 15.65
+          "checked_at_utc": "2026-12-02T14:46:34Z",
+          "elapsed_sec": 40.35
         },
         {
           "channel": "cctv2",
@@ -220,25 +220,25 @@
           "score": 83,
           "decode_errors": 0,
           "resolution": "720x576",
-          "bitrate_kbps": 2758.0,
+          "bitrate_kbps": 2730.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              149.4,
-              142.3,
-              98.6
+              142.1,
+              133.6,
+              119.1
             ],
-            "lum_mean": 139.5,
-            "lum_std": 45.6,
-            "quant_colors": 365,
+            "lum_mean": 134.5,
+            "lum_std": 53.0,
+            "quant_colors": 127,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:15:32Z",
-          "elapsed_sec": 14.57
+          "checked_at_utc": "2026-12-02T14:46:21Z",
+          "elapsed_sec": 12.9
         }
       ],
       "fallback": [
@@ -257,9 +257,21 @@
           "error_kind": "dead"
         },
         {
+          "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://173.208.212.130:8181/720p/cctv2.m3u8",
+          "score": 0,
+          "error": "seg0:too_small(190)",
+          "error_kind": "dead"
+        },
+        {
           "url": "http://173.208.212.130:8181/1080p/cctv2.m3u8",
           "score": 0,
-          "error": "seg0:too_small(172)",
+          "error": "seg0:too_small(193)",
           "error_kind": "dead"
         },
         {
@@ -269,28 +281,22 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://sagrad.org:8181/3m1080p/cctv2.m3u8",
+          "url": "http://104.152.209.49:8181/720p/cctv2.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
+          "url": "http://173.208.234.146/live/cctv2.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
         },
         {
           "url": "http://192.151.150.154/live/cctv2hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
         },
         {
           "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8",
@@ -305,55 +311,81 @@
       "selected": [
         {
           "channel": "cctv3",
+          "url": "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8",
+          "score": 95,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8619.0,
+          "segments_ok": 1,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              113.2,
+              110.1,
+              108.3
+            ],
+            "lum_mean": 110.8,
+            "lum_std": 58.7,
+            "quant_colors": 385,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead",
+          "checked_at_utc": "2026-12-02T14:46:41Z",
+          "elapsed_sec": 21.51
+        },
+        {
+          "channel": "cctv3",
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+          "score": 86,
+          "decode_errors": 0,
+          "resolution": "1280x720",
+          "bitrate_kbps": 1293.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              120.6,
+              116.4,
+              115.0
+            ],
+            "lum_mean": 117.5,
+            "lum_std": 67.3,
+            "quant_colors": 404,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:46:42Z",
+          "elapsed_sec": 2.17
+        },
+        {
+          "channel": "cctv3",
           "url": "http://119.39.9.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 83,
           "decode_errors": 0,
           "resolution": "720x576",
-          "bitrate_kbps": 2591.0,
+          "bitrate_kbps": 2479.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              122.9,
-              85.3,
-              87.5
+              181.3,
+              174.3,
+              165.3
             ],
-            "lum_mean": 96.8,
-            "lum_std": 60.0,
-            "quant_colors": 416,
+            "lum_mean": 175.4,
+            "lum_std": 67.6,
+            "quant_colors": 260,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:16:13Z",
-          "elapsed_sec": 16.37
-        },
-        {
-          "channel": "cctv3",
-          "url": "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 68,
-          "decode_errors": 3,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 8362.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              143.6,
-              87.5,
-              85.9
-            ],
-            "lum_mean": 104.1,
-            "lum_std": 46.2,
-            "quant_colors": 236,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:15:46Z",
-          "elapsed_sec": 27.08
+          "checked_at_utc": "2026-12-02T14:46:58Z",
+          "elapsed_sec": 10.03
         }
       ],
       "fallback": [
@@ -365,36 +397,6 @@
         }
       ],
       "eliminated": [
-        {
-          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://192.151.150.154/live/cctv3hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://183.223.157.33:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://222.89.19.13:808/hls/3/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
         {
           "url": "http://69.30.245.50/live/cctv3.m3u8",
           "score": 0,
@@ -414,9 +416,27 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://124.228.160.3:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 18,
-          "error": "seg1:HTTP 404",
+          "url": "http://107.150.60.122/live/cctv3hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://107.150.60.122/live//cctv3hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv3hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://173.208.234.146/live/cctv3.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
@@ -424,6 +444,12 @@
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
+        },
+        {
+          "url": "http://124.228.160.3:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
+          "error": null,
+          "error_kind": null
         }
       ]
     },
@@ -432,81 +458,81 @@
       "selected": [
         {
           "channel": "cctv4",
-          "url": "http://60.223.94.153:9003/hls/4/index.m3u8",
+          "url": "http://183.129.255.66:8480/hls/4/index.m3u8",
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 7730.0,
+          "bitrate_kbps": 7213.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              80.6,
-              85.7,
-              83.2
+              106.7,
+              156.7,
+              190.0
             ],
-            "lum_mean": 83.9,
-            "lum_std": 44.3,
-            "quant_colors": 107,
+            "lum_mean": 145.5,
+            "lum_std": 32.8,
+            "quant_colors": 238,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:16:30Z",
-          "elapsed_sec": 12.53
+          "checked_at_utc": "2026-12-02T14:47:44Z",
+          "elapsed_sec": 30.21
         },
         {
           "channel": "cctv4",
           "url": "http://222.223.41.27:8888/hls/4/index.m3u8",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8434.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              73.7,
+              84.6,
+              120.8
+            ],
+            "lum_mean": 85.4,
+            "lum_std": 44.3,
+            "quant_colors": 231,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:47:14Z",
+          "elapsed_sec": 9.91
+        },
+        {
+          "channel": "cctv4",
+          "url": "http://120.40.39.246:352/newlive/live/hls/4/live.m3u8",
           "score": 95,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8624.0,
+          "bitrate_kbps": 9038.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              78.3,
-              83.2,
-              81.3
+              122.4,
+              146.8,
+              166.9
             ],
-            "lum_mean": 81.5,
-            "lum_std": 62.0,
-            "quant_colors": 108,
+            "lum_mean": 141.8,
+            "lum_std": 53.2,
+            "quant_colors": 194,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:16:51Z",
-          "elapsed_sec": 79.96
-        },
-        {
-          "channel": "cctv4",
-          "url": "http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 83,
-          "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 2719.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              30.6,
-              36.3,
-              40.7
-            ],
-            "lum_mean": 35.1,
-            "lum_std": 20.2,
-            "quant_colors": 80,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:17:28Z",
-          "elapsed_sec": 11.95
+          "checked_at_utc": "2026-12-02T14:47:46Z",
+          "elapsed_sec": 24.54
         }
       ],
       "fallback": [
@@ -519,39 +545,39 @@
       ],
       "eliminated": [
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "url": "http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
           "score": 40,
           "error": null,
           "error_kind": null
         },
         {
-          "url": "http://222.89.19.13:808/hls/4/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
+          "url": "http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
         },
         {
-          "url": "http://183.129.255.66:8480/hls/4/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
+          "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
         },
         {
-          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8",
+          "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
           "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
         },
         {
-          "url": "http://fuxin.yunjifei.top:999/tsfile/live/0004_1.m3u8?key=txiptv",
-          "score": 35,
+          "url": "http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
           "error": "seg1:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119452.ts",
+          "url": "http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
           "score": 0,
-          "error": "timeout",
+          "error": "seg0:timeout",
           "error_kind": "transient"
         }
       ]
@@ -561,81 +587,81 @@
       "selected": [
         {
           "channel": "cctv5",
-          "url": "http://222.223.41.27:8888/hls/5/index.m3u8",
-          "score": 95,
+          "url": "http://120.40.39.246:352/newlive/live/hls/5/live.m3u8",
+          "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8439.0,
+          "bitrate_kbps": 8632.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              26.6,
+              72.6,
+              28.1
+            ],
+            "lum_mean": 53.7,
+            "lum_std": 40.1,
+            "quant_colors": 201,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:48:24Z",
+          "elapsed_sec": 28.57
+        },
+        {
+          "channel": "cctv5",
+          "url": "http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 12769.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              161.5,
+              155.5,
+              162.5
+            ],
+            "lum_mean": 158.1,
+            "lum_std": 43.7,
+            "quant_colors": 230,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:48:48Z",
+          "elapsed_sec": 13.93
+        },
+        {
+          "channel": "cctv5",
+          "url": "http://110.72.84.44:808/hls/14/index.m3u8",
+          "score": 59,
+          "decode_errors": 4,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8325.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              41.0,
-              37.3,
-              92.8
+              78.7,
+              74.9,
+              81.6
             ],
-            "lum_mean": 44.7,
-            "lum_std": 34.8,
-            "quant_colors": 395,
+            "lum_mean": 76.8,
+            "lum_std": 55.2,
+            "quant_colors": 203,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:19:00Z",
-          "elapsed_sec": 96.42
-        },
-        {
-          "channel": "cctv5",
-          "url": "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8",
-          "score": 83,
-          "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 2895.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              81.7,
-              76.0,
-              115.7
-            ],
-            "lum_mean": 82.2,
-            "lum_std": 61.6,
-            "quant_colors": 282,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:19:19Z",
-          "elapsed_sec": 24.39
-        },
-        {
-          "channel": "cctv5",
-          "url": "http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8",
-          "score": 83,
-          "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 2886.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              79.9,
-              61.6,
-              13.3
-            ],
-            "lum_mean": 61.6,
-            "lum_std": 51.9,
-            "quant_colors": 227,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:19:03Z",
-          "elapsed_sec": 15.62
+          "checked_at_utc": "2026-12-02T14:48:37Z",
+          "elapsed_sec": 10.74
         }
       ],
       "fallback": [
@@ -648,43 +674,25 @@
       ],
       "eliminated": [
         {
-          "url": "http://110.72.84.44:808/hls/38/index.m3u8",
-          "score": 39,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 22,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://104.152.209.49:8181/720p/cctv5p.m3u8",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://110.72.84.64:808/hls/14/index.m3u8",
-          "score": 39,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 35,
-          "error": "seg1:HTTP 404",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
           "url": "http://69.30.245.50/live/cctv5.m3u8",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv5hd.m3u8",
           "score": 0,
           "error": "NOT_M3U8",
           "error_kind": "dead"
@@ -697,7 +705,7 @@
         },
         {
           "url": "http://124.228.160.3:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 28,
+          "score": 24,
           "error": "seg1:HTTP 404",
           "error_kind": "dead"
         }
@@ -708,29 +716,55 @@
       "selected": [
         {
           "channel": "cctv6",
-          "url": "http://120.40.39.246:352/newlive/live/hls/7/live.m3u8",
+          "url": "http://183.129.255.66:8480/hls/7/index.m3u8",
           "score": 95,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8617.0,
+          "bitrate_kbps": 7245.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              31.3,
-              41.2,
-              46.9
+              23.7,
+              27.1,
+              19.8
             ],
-            "lum_mean": 38.9,
-            "lum_std": 50.8,
-            "quant_colors": 133,
+            "lum_mean": 25.2,
+            "lum_std": 25.1,
+            "quant_colors": 70,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:20:37Z",
-          "elapsed_sec": 18.23
+          "checked_at_utc": "2026-12-02T14:49:11Z",
+          "elapsed_sec": 17.17
+        },
+        {
+          "channel": "cctv6",
+          "url": "http://110.72.84.64:808/hls/39/index.m3u8",
+          "score": 56,
+          "decode_errors": 6,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8427.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              28.3,
+              31.8,
+              24.1
+            ],
+            "lum_mean": 29.9,
+            "lum_std": 31.3,
+            "quant_colors": 82,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:49:28Z",
+          "elapsed_sec": 10.01
         }
       ],
       "fallback": [
@@ -757,20 +791,26 @@
         {
           "url": "http://204.12.221.218:8181/3m1080p/cctv6.m3u8",
           "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
         },
         {
-          "url": "http://173.208.234.146/live/cctv6.m3u8",
+          "url": "http://198.204.228.26/live/cctv6hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://173.208.212.130:8181/1080p/cctv6.m3u8",
+          "url": "http://104.152.209.49:8181/720p/cctv6.m3u8",
           "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://183.223.157.33:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
         },
         {
           "url": "http://107.150.60.122/live/cctv6hd.m3u8",
@@ -779,34 +819,22 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://192.151.150.154/live/cctv6hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://107.150.60.122/live//cctv6hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv6hd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "NOT_M3U8",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://222.89.19.13:808/hls/6/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
           "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8",
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://124.228.160.3:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead"
         }
       ]
     },
@@ -815,81 +843,81 @@
       "selected": [
         {
           "channel": "cctv7",
-          "url": "http://221.226.51.220:50081/newlive/live/hls/8/live.m3u8",
-          "score": 78,
+          "url": "http://101.66.199.139:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
           "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 2840.0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7954.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              69.6,
+              80.0,
+              67.1
+            ],
+            "lum_mean": 75.4,
+            "lum_std": 52.0,
+            "quant_colors": 77,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:50:01Z",
+          "elapsed_sec": 10.73
+        },
+        {
+          "channel": "cctv7",
+          "url": "http://120.40.39.246:352/newlive/live/hls/8/live.m3u8",
+          "score": 95,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8948.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              70.5,
-              45.0,
-              25.8
+              79.5,
+              82.9,
+              70.4
             ],
-            "lum_mean": 50.4,
-            "lum_std": 41.0,
-            "quant_colors": 152,
+            "lum_mean": 80.4,
+            "lum_std": 57.4,
+            "quant_colors": 77,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:21:27Z",
-          "elapsed_sec": 17.95
+          "checked_at_utc": "2026-12-02T14:50:24Z",
+          "elapsed_sec": 16.92
         },
         {
           "channel": "cctv7",
-          "url": "http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 72,
-          "decode_errors": 2,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 8079.0,
-          "segments_ok": 2,
+          "url": "http://221.226.51.220:50081/newlive/live/hls/8/live.m3u8",
+          "score": 78,
+          "decode_errors": 0,
+          "resolution": "720x576",
+          "bitrate_kbps": 2955.0,
+          "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              49.0,
-              50.8,
-              51.8
+              79.2,
+              72.6,
+              58.3
             ],
-            "lum_mean": 50.4,
-            "lum_std": 34.1,
-            "quant_colors": 73,
+            "lum_mean": 72.9,
+            "lum_std": 64.4,
+            "quant_colors": 124,
             "flag": "ok"
           },
           "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:20:56Z",
-          "elapsed_sec": 8.54
-        },
-        {
-          "channel": "cctv7",
-          "url": "http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 60,
-          "decode_errors": 5,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 8617.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              44.2,
-              38.5,
-              37.6
-            ],
-            "lum_mean": 40.1,
-            "lum_std": 32.5,
-            "quant_colors": 60,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:21:19Z",
-          "elapsed_sec": 13.84
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead",
+          "checked_at_utc": "2026-12-02T14:50:38Z",
+          "elapsed_sec": 57.16
         }
       ],
       "fallback": [
@@ -902,7 +930,19 @@
       ],
       "eliminated": [
         {
-          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+          "url": "http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv7hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://173.208.234.146/live/cctv7.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
@@ -914,40 +954,28 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
+          "url": "http://58.54.146.106:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 39,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://59.39.89.130:60901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
           "error": null,
           "error_kind": null
         },
         {
-          "url": "http://192.151.150.154/live/cctv7hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
+          "url": "http://124.90.45.52:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
+          "error": "seg1:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://107.150.60.122/live/cctv7hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv7hd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "NOT_M3U8",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "NOT_M3U8",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8",
-          "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
+          "url": "http://113.25.252.226:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
+          "error": null,
+          "error_kind": null
         }
       ]
     },
@@ -956,29 +984,81 @@
       "selected": [
         {
           "channel": "cctv8",
-          "url": "http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 64,
-          "decode_errors": 3,
+          "url": "http://101.66.194.188:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
+          "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 2471.0,
+          "bitrate_kbps": 8515.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              84.8,
-              68.5,
-              60.5
+              108.9,
+              100.4,
+              85.5
             ],
-            "lum_mean": 72.5,
-            "lum_std": 46.2,
-            "quant_colors": 117,
+            "lum_mean": 101.3,
+            "lum_std": 77.7,
+            "quant_colors": 129,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:21:57Z",
-          "elapsed_sec": 5.33
+          "checked_at_utc": "2026-12-02T14:50:52Z",
+          "elapsed_sec": 20.81
+        },
+        {
+          "channel": "cctv8",
+          "url": "http://58.56.162.102:4466/newlive/live/hls/9/live.m3u8",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8869.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              81.9,
+              75.7,
+              64.2
+            ],
+            "lum_mean": 76.2,
+            "lum_std": 55.7,
+            "quant_colors": 120,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:51:17Z",
+          "elapsed_sec": 19.93
+        },
+        {
+          "channel": "cctv8",
+          "url": "http://120.40.39.246:352/newlive/live/hls/9/live.m3u8",
+          "score": 95,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8603.0,
+          "segments_ok": 1,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              89.1,
+              80.5,
+              67.8
+            ],
+            "lum_mean": 81.6,
+            "lum_std": 68.2,
+            "quant_colors": 177,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead",
+          "checked_at_utc": "2026-12-02T14:51:33Z",
+          "elapsed_sec": 23.26
         }
       ],
       "fallback": [
@@ -991,25 +1071,25 @@
       ],
       "eliminated": [
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://101.66.195.24:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+          "url": "http://192.151.150.154/live/cctv8k.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://204.12.221.218:8181/3m1080p/cctv8.m3u8",
+          "url": "http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 36,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://58.54.146.106:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 43,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
@@ -1021,37 +1101,25 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
-          "score": 0,
-          "error": "seg0:too_small(192)",
-          "error_kind": "dead"
-        },
-        {
           "url": "http://sagrad.org:8181/3m1080p/cctv8.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009",
+          "url": "http://192.151.150.154/live/cctv8hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://173.208.212.130:8181/1080p/cctv8.m3u8",
+          "url": "http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
           "score": 0,
-          "error": "seg0:too_small(172)",
-          "error_kind": "dead"
+          "error": "timeout",
+          "error_kind": "transient"
         },
         {
-          "url": "http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://fuxin.yunjifei.top:999/tsfile/live/0008_1.m3u8?key=txiptv",
+          "url": "http://118.193.115.2:9901/tsfile/live/0008_1.m3u8?key=txiptv",
           "score": 35,
           "error": "seg1:HTTP 404",
           "error_kind": "dead"
@@ -1063,81 +1131,81 @@
       "selected": [
         {
           "channel": "cctv9",
-          "url": "http://221.226.51.220:50081/newlive/live/hls/10/live.m3u8",
-          "score": 78,
+          "url": "http://101.66.194.188:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
           "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 2850.0,
-          "segments_ok": 1,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              162.5,
-              121.4,
-              73.8
-            ],
-            "lum_mean": 128.3,
-            "lum_std": 54.0,
-            "quant_colors": 248,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:24:46Z",
-          "elapsed_sec": 33.41
-        },
-        {
-          "channel": "cctv9",
-          "url": "http://play.kankanlive.com/live/1698423397390920.m3u8",
-          "score": 77,
-          "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 543.0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7834.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              198.5,
-              141.5,
-              110.0
+              102.9,
+              110.9,
+              80.8
             ],
-            "lum_mean": 155.0,
-            "lum_std": 64.1,
-            "quant_colors": 314,
+            "lum_mean": 105.0,
+            "lum_std": 22.7,
+            "quant_colors": 106,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:25:42Z",
-          "elapsed_sec": 15.59
+          "checked_at_utc": "2026-12-02T14:51:39Z",
+          "elapsed_sec": 54.72
         },
         {
           "channel": "cctv9",
-          "url": "https://v4-702cae17a28d6e4f0c0002bba021d934.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=74e29118fb7722f46874204741c0bad8",
-          "score": 77,
+          "url": "http://101.66.198.250:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
           "decode_errors": 0,
-          "resolution": "720x576",
-          "bitrate_kbps": 535.0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7900.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              43.4,
-              43.8,
-              41.5
+              87.0,
+              84.8,
+              78.4
             ],
-            "lum_mean": 43.5,
-            "lum_std": 20.2,
-            "quant_colors": 53,
+            "lum_mean": 84.7,
+            "lum_std": 51.8,
+            "quant_colors": 136,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:23:11Z",
-          "elapsed_sec": 4.41
+          "checked_at_utc": "2026-12-02T14:51:46Z",
+          "elapsed_sec": 10.19
+        },
+        {
+          "channel": "cctv9",
+          "url": "http://222.223.41.27:8888/hls/9/index.m3u8",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 8637.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              81.0,
+              75.8,
+              56.5
+            ],
+            "lum_mean": 75.2,
+            "lum_std": 37.1,
+            "quant_colors": 159,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:51:57Z",
+          "elapsed_sec": 12.51
         }
       ],
       "fallback": [
@@ -1150,46 +1218,22 @@
       ],
       "eliminated": [
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
+          "url": "http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
           "error": null,
           "error_kind": null
         },
         {
-          "url": "http://183.129.255.66:8480/hls/10/index.m3u8",
+          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8",
           "score": 0,
-          "error": "timeout",
+          "error": "connection",
           "error_kind": "transient"
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 35,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://fuxin.yunjifei.top:999/tsfile/live/0009_1.m3u8?key=txiptv",
-          "score": 35,
+          "url": "http://113.25.252.226:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
           "error": "seg1:HTTP 404",
           "error_kind": "dead"
-        },
-        {
-          "url": "https://xykt-fix.github.io/Y77.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=ce32845c9e729d647e73f4c3dd944c3c",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
         }
       ]
     },
@@ -1198,29 +1242,81 @@
       "selected": [
         {
           "channel": "cctv10",
-          "url": "http://120.40.39.246:352/newlive/live/hls/11/live.m3u8",
+          "url": "http://101.66.194.217:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7735.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              97.7,
+              94.5,
+              91.7
+            ],
+            "lum_mean": 95.1,
+            "lum_std": 74.8,
+            "quant_colors": 139,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:53:21Z",
+          "elapsed_sec": 38.65
+        },
+        {
+          "channel": "cctv10",
+          "url": "http://101.66.198.250:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7862.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              138.2,
+              174.3,
+              176.9
+            ],
+            "lum_mean": 163.8,
+            "lum_std": 65.2,
+            "quant_colors": 169,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:53:10Z",
+          "elapsed_sec": 10.82
+        },
+        {
+          "channel": "cctv10",
+          "url": "http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8",
           "score": 95,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 9201.0,
+          "bitrate_kbps": 9051.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              145.5,
-              122.6,
-              110.4
+              46.5,
+              44.5,
+              43.0
             ],
-            "lum_mean": 128.1,
-            "lum_std": 43.4,
-            "quant_colors": 314,
+            "lum_mean": 44.9,
+            "lum_std": 38.6,
+            "quant_colors": 53,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:26:53Z",
-          "elapsed_sec": 28.99
+          "checked_at_utc": "2026-12-02T14:53:28Z",
+          "elapsed_sec": 23.72
         }
       ],
       "fallback": [
@@ -1233,34 +1329,28 @@
       ],
       "eliminated": [
         {
-          "url": "http://101.66.195.24:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
           "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://107.150.60.122/live/cctv10hd.m3u8",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv10hd",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
           "url": "http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 43,
+          "score": 23,
           "error": null,
           "error_kind": null
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv10hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
         },
         {
           "url": "http://38.75.136.137:98/gslb/dsdqca/nxwshd.m3u8?auth=test20251009",
@@ -1287,12 +1377,6 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://192.151.150.154/live/cctv10hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
           "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8",
           "score": 0,
           "error": "connection",
@@ -1305,55 +1389,29 @@
       "selected": [
         {
           "channel": "cctv11",
-          "url": "http://120.40.39.246:352/newlive/live/hls/12/live.m3u8",
-          "score": 95,
-          "decode_errors": 0,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 9050.0,
-          "segments_ok": 1,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              80.9,
-              83.9,
-              106.2
-            ],
-            "lum_mean": 85.6,
-            "lum_std": 45.1,
-            "quant_colors": 359,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:28:11Z",
-          "elapsed_sec": 20.61
-        },
-        {
-          "channel": "cctv11",
           "url": "http://222.223.41.27:8888/hls/11/index.m3u8",
-          "score": 95,
+          "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8530.0,
-          "segments_ok": 1,
+          "bitrate_kbps": 8454.0,
+          "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              78.5,
-              75.2,
-              109.3
+              94.5,
+              79.8,
+              70.3
             ],
-            "lum_mean": 80.1,
-            "lum_std": 44.1,
-            "quant_colors": 333,
+            "lum_mean": 83.1,
+            "lum_std": 47.9,
+            "quant_colors": 165,
             "flag": "ok"
           },
           "frame": null,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:28:10Z",
-          "elapsed_sec": 125.33
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:53:52Z",
+          "elapsed_sec": 12.05
         },
         {
           "channel": "cctv11",
@@ -1361,25 +1419,51 @@
           "score": 86,
           "decode_errors": 0,
           "resolution": "1280x720",
-          "bitrate_kbps": 1719.0,
+          "bitrate_kbps": 1742.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              61.6,
-              61.4,
-              115.6
+              89.1,
+              75.9,
+              68.1
             ],
-            "lum_mean": 67.6,
-            "lum_std": 42.6,
-            "quant_colors": 349,
+            "lum_mean": 79.0,
+            "lum_std": 53.6,
+            "quant_colors": 174,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:28:22Z",
-          "elapsed_sec": 24.27
+          "checked_at_utc": "2026-12-02T14:54:00Z",
+          "elapsed_sec": 19.7
+        },
+        {
+          "channel": "cctv11",
+          "url": "http://101.66.198.121:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 83,
+          "decode_errors": 0,
+          "resolution": "720x576",
+          "bitrate_kbps": 2367.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              94.2,
+              80.1,
+              67.9
+            ],
+            "lum_mean": 82.9,
+            "lum_std": 47.7,
+            "quant_colors": 170,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:54:18Z",
+          "elapsed_sec": 7.84
         }
       ],
       "fallback": [
@@ -1392,13 +1476,7 @@
       ],
       "eliminated": [
         {
-          "url": "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 40,
           "error": null,
           "error_kind": null
@@ -1416,22 +1494,22 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://104.152.209.49:8181/720p/cctv11.m3u8",
+          "url": "http://173.208.234.146/live/cctv11.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://101.66.195.24:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
+          "url": "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 35,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead"
         },
         {
-          "url": "http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 23,
-          "error": null,
-          "error_kind": null
+          "url": "http://124.228.160.3:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead"
         }
       ]
     },
@@ -1440,55 +1518,81 @@
       "selected": [
         {
           "channel": "cctv12",
-          "url": "http://101.66.198.121:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "url": "http://101.66.194.188:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 7579.0,
+          "bitrate_kbps": 7894.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              177.5,
-              177.5,
-              176.9
+              53.8,
+              61.2,
+              48.4
             ],
-            "lum_mean": 177.5,
-            "lum_std": 75.0,
-            "quant_colors": 142,
+            "lum_mean": 57.5,
+            "lum_std": 50.9,
+            "quant_colors": 267,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:29:03Z",
-          "elapsed_sec": 29.85
+          "checked_at_utc": "2026-12-02T14:54:25Z",
+          "elapsed_sec": 19.34
         },
         {
           "channel": "cctv12",
-          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-          "score": 83,
+          "url": "http://101.66.198.250:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 100,
           "decode_errors": 0,
-          "resolution": "1280x720",
-          "bitrate_kbps": 589.0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7894.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              116.4,
-              133.3,
-              110.2
+              53.8,
+              61.2,
+              48.4
             ],
-            "lum_mean": 125.6,
-            "lum_std": 68.3,
+            "lum_mean": 57.5,
+            "lum_std": 50.9,
+            "quant_colors": 267,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:54:25Z",
+          "elapsed_sec": 21.17
+        },
+        {
+          "channel": "cctv12",
+          "url": "http://101.66.194.217:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 95,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 7753.0,
+          "segments_ok": 1,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              51.1,
+              50.6,
+              28.8
+            ],
+            "lum_mean": 48.3,
+            "lum_std": 46.7,
             "quant_colors": 184,
             "flag": "ok"
           },
           "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:29:33Z",
-          "elapsed_sec": 0.99
+          "error": "seg1:HTTP 404",
+          "error_kind": "dead",
+          "checked_at_utc": "2026-12-02T14:54:20Z",
+          "elapsed_sec": 37.87
         }
       ],
       "fallback": [
@@ -1501,64 +1605,46 @@
       ],
       "eliminated": [
         {
+          "url": "http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv12hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
           "url": "http://173.208.234.146/live/cctv12.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://183.129.255.66:8480/hls/13/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://153.0.171.163:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 23,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://124.228.160.3:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 23,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv12hd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "NOT_M3U8",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://38.75.136.137:98/gslb/dsdqca/xzwshd.m3u8?auth=test20251009",
-          "score": 0,
-          "error": "NOT_M3U8",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://107.150.60.122/live/cctv12hd.m3u8",
+          "url": "http://104.152.209.49:8181/720p/cctv12.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://107.150.60.122/live//cctv12hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
+          "url": "http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 35,
+          "error": "seg1:HTTP 404",
           "error_kind": "dead"
-        },
-        {
-          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv12",
-          "score": 0,
-          "error": "[errno -3] temporary failure in name resolution",
-          "error_kind": "network"
-        },
-        {
-          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8",
-          "score": 0,
-          "error": "connection",
-          "error_kind": "transient"
         }
       ]
     },
@@ -1567,29 +1653,29 @@
       "selected": [
         {
           "channel": "cctv13",
-          "url": "http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "url": "http://183.129.255.66:8480/hls/14/index.m3u8",
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8582.0,
+          "bitrate_kbps": 7768.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              140.9,
-              144.7,
-              150.8
+              79.3,
+              78.2,
+              86.9
             ],
-            "lum_mean": 144.3,
-            "lum_std": 46.9,
-            "quant_colors": 143,
+            "lum_mean": 79.5,
+            "lum_std": 69.1,
+            "quant_colors": 286,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:30:34Z",
-          "elapsed_sec": 26.88
+          "checked_at_utc": "2026-12-02T14:55:22Z",
+          "elapsed_sec": 17.8
         },
         {
           "channel": "cctv13",
@@ -1597,7 +1683,7 @@
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 5506.0,
+          "bitrate_kbps": 5499.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
@@ -1614,34 +1700,34 @@
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:30:05Z",
-          "elapsed_sec": 6.22
+          "checked_at_utc": "2026-12-02T14:55:10Z",
+          "elapsed_sec": 11.56
         },
         {
           "channel": "cctv13",
-          "url": "http://58.56.162.102:4466/newlive/live/hls/14/live.m3u8",
+          "url": "http://101.66.194.217:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 95,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 9059.0,
+          "bitrate_kbps": 8609.0,
           "segments_ok": 1,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              121.9,
-              122.8,
-              118.4
+              112.2,
+              103.3,
+              113.4
             ],
-            "lum_mean": 122.0,
-            "lum_std": 42.6,
-            "quant_colors": 119,
+            "lum_mean": 107.1,
+            "lum_std": 49.7,
+            "quant_colors": 400,
             "flag": "ok"
           },
           "frame": null,
           "error": "seg1:HTTP 404",
           "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:30:13Z",
-          "elapsed_sec": 173.7
+          "checked_at_utc": "2026-12-02T14:55:09Z",
+          "elapsed_sec": 44.47
         }
       ],
       "fallback": [
@@ -1654,27 +1740,9 @@
       ],
       "eliminated": [
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 40,
-          "error": null,
-          "error_kind": null
-        },
-        {
           "url": "http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 35,
+          "score": 39,
           "error": "seg1:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://173.208.234.146/live/cctv13.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://192.151.150.154/live/cctv13hd.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
@@ -1690,9 +1758,21 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://104.152.209.49:8181/720p/cctv13.m3u8",
-          "score": 0,
-          "error": "seg0:HTTP 404",
+          "url": "http://153.0.171.163:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://49.70.189.149:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
+          "error": null,
+          "error_kind": null
+        },
+        {
+          "url": "http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 18,
+          "error": "seg1:HTTP 404",
           "error_kind": "dead"
         }
       ]
@@ -1702,29 +1782,29 @@
       "selected": [
         {
           "channel": "cctv14",
-          "url": "http://101.66.198.121:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "url": "http://101.66.194.188:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 7540.0,
+          "bitrate_kbps": 7790.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              164.8,
-              162.9,
-              157.1
+              63.6,
+              65.3,
+              71.2
             ],
-            "lum_mean": 162.8,
-            "lum_std": 44.7,
-            "quant_colors": 221,
+            "lum_mean": 65.5,
+            "lum_std": 29.0,
+            "quant_colors": 129,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:30:43Z",
-          "elapsed_sec": 32.82
+          "checked_at_utc": "2026-12-02T14:56:02Z",
+          "elapsed_sec": 20.69
         },
         {
           "channel": "cctv14",
@@ -1732,7 +1812,7 @@
           "score": 100,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 5507.0,
+          "bitrate_kbps": 5493.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
@@ -1749,34 +1829,34 @@
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:31:00Z",
-          "elapsed_sec": 5.52
+          "checked_at_utc": "2026-12-02T14:56:07Z",
+          "elapsed_sec": 5.9
         },
         {
           "channel": "cctv14",
-          "url": "http://120.40.39.246:352/newlive/live/hls/15/live.m3u8",
-          "score": 67,
-          "decode_errors": 2,
+          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv14",
+          "score": 96,
+          "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 8987.0,
-          "segments_ok": 1,
+          "bitrate_kbps": 3238.0,
+          "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              131.3,
-              138.0,
-              74.7
+              54.0,
+              57.4,
+              60.8
             ],
-            "lum_mean": 128.8,
-            "lum_std": 42.7,
-            "quant_colors": 391,
+            "lum_mean": 56.8,
+            "lum_std": 31.9,
+            "quant_colors": 192,
             "flag": "ok"
           },
           "frame": null,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:31:38Z",
-          "elapsed_sec": 39.17
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:56:23Z",
+          "elapsed_sec": 2.81
         }
       ],
       "fallback": [
@@ -1789,19 +1869,43 @@
       ],
       "eliminated": [
         {
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd",
+          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 5,
-          "error": "seg1:HTTP 404",
+          "url": "http://198.204.228.26/live/cctv14hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+          "url": "http://192.151.150.154/live/cctv14hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/chcdzdyhd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv14hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/hunwshd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv14hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
@@ -1813,28 +1917,10 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://104.152.209.49:8181/720p/cctv14.m3u8",
+          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8",
           "score": 0,
-          "error": "seg0:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 23,
-          "error": null,
-          "error_kind": null
-        },
-        {
-          "url": "http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 18,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
-        },
-        {
-          "url": "http://fuxin.yunjifei.top:999/tsfile/live/0014_1.m3u8?key=txiptv",
-          "score": 35,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
+          "error": "connection",
+          "error_kind": "transient"
         }
       ]
     },
@@ -1843,81 +1929,81 @@
       "selected": [
         {
           "channel": "cctv15",
-          "url": "http://222.223.41.27:8888/hls/15/index.m3u8",
-          "score": 95,
-          "decode_errors": 0,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 8571.0,
-          "segments_ok": 1,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              57.8,
-              115.8,
-              180.6
-            ],
-            "lum_mean": 105.8,
-            "lum_std": 31.4,
-            "quant_colors": 299,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead",
-          "checked_at_utc": "2026-12-01T08:32:58Z",
-          "elapsed_sec": 46.79
-        },
-        {
-          "channel": "cctv15",
-          "url": "http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8",
-          "score": 86,
-          "decode_errors": 0,
-          "resolution": "1280x720",
-          "bitrate_kbps": 1688.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              52.4,
-              97.6,
-              90.6
-            ],
-            "lum_mean": 83.3,
-            "lum_std": 36.9,
-            "quant_colors": 526,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:33:29Z",
-          "elapsed_sec": 20.36
-        },
-        {
-          "channel": "cctv15",
-          "url": "http://119.39.9.8:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "url": "http://101.66.194.188:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
           "score": 83,
           "decode_errors": 0,
           "resolution": "720x576",
-          "bitrate_kbps": 2678.0,
+          "bitrate_kbps": 2396.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              54.0,
-              95.8,
-              113.6
+              51.4,
+              42.8,
+              35.4
             ],
-            "lum_mean": 85.3,
-            "lum_std": 41.2,
-            "quant_colors": 476,
+            "lum_mean": 44.5,
+            "lum_std": 49.5,
+            "quant_colors": 129,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:34:17Z",
-          "elapsed_sec": 16.46
+          "checked_at_utc": "2026-12-02T14:56:36Z",
+          "elapsed_sec": 20.8
+        },
+        {
+          "channel": "cctv15",
+          "url": "http://101.66.194.217:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 83,
+          "decode_errors": 0,
+          "resolution": "720x576",
+          "bitrate_kbps": 2363.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              70.8,
+              55.2,
+              44.7
+            ],
+            "lum_mean": 58.7,
+            "lum_std": 40.9,
+            "quant_colors": 170,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:56:34Z",
+          "elapsed_sec": 21.27
+        },
+        {
+          "channel": "cctv15",
+          "url": "http://101.66.199.139:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
+          "score": 83,
+          "decode_errors": 0,
+          "resolution": "720x576",
+          "bitrate_kbps": 2386.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              68.3,
+              49.5,
+              32.9
+            ],
+            "lum_mean": 53.2,
+            "lum_std": 40.7,
+            "quant_colors": 175,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:56:26Z",
+          "elapsed_sec": 15.15
         }
       ],
       "fallback": [
@@ -1936,46 +2022,104 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "url": "http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
           "score": 40,
           "error": null,
           "error_kind": null
         },
         {
-          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
+          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv15hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/chcymdyhd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/jxwshd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://107.150.60.122/live/cctv15hd.m3u8",
           "score": 0,
           "error": "seg0:HTTP 404",
           "error_kind": "dead"
         },
         {
-          "url": "http://198.204.228.26/live/cctv15hd.m3u8",
+          "url": "http://107.150.60.122/live//cctv15hd.m3u8",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/index.m3u8",
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
-        },
-        {
-          "url": "http://101.66.199.74:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://101.66.195.24:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
-        },
-        {
-          "url": "http://124.228.160.3:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 18,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
         }
       ]
     },
     "cctv16": {
       "display": "CCTV-16 奥林匹克",
       "selected": [
+        {
+          "channel": "cctv16",
+          "url": "https://cdn.qd.je/163189.php?id=cctv16",
+          "score": 96,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 3243.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              91.0,
+              83.7,
+              89.6
+            ],
+            "lum_mean": 86.5,
+            "lum_std": 26.1,
+            "quant_colors": 201,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:56:56Z",
+          "elapsed_sec": 3.39
+        },
+        {
+          "channel": "cctv16",
+          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16",
+          "score": 96,
+          "decode_errors": 0,
+          "resolution": "1920x1080",
+          "bitrate_kbps": 3622.0,
+          "segments_ok": 2,
+          "segments_total": 2,
+          "color": {
+            "mean_rgb": [
+              120.3,
+              90.3,
+              77.0
+            ],
+            "lum_mean": 97.8,
+            "lum_std": 16.5,
+            "quant_colors": 146,
+            "flag": "ok"
+          },
+          "frame": null,
+          "error": null,
+          "error_kind": null,
+          "checked_at_utc": "2026-12-02T14:56:57Z",
+          "elapsed_sec": 3.49
+        },
         {
           "channel": "cctv16",
           "url": "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8",
@@ -1999,8 +2143,8 @@
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:34:54Z",
-          "elapsed_sec": 3.32
+          "checked_at_utc": "2026-12-02T14:57:01Z",
+          "elapsed_sec": 3.84
         }
       ],
       "fallback": [
@@ -2013,6 +2157,12 @@
       ],
       "eliminated": [
         {
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "seg0:HTTP 404",
+          "error_kind": "dead"
+        },
+        {
           "url": "http://192.151.150.154/live/cctv16hd.m3u8",
           "score": 0,
           "error": "NOT_M3U8",
@@ -2023,12 +2173,6 @@
           "score": 0,
           "error": "NOT_M3U8",
           "error_kind": "dead"
-        },
-        {
-          "url": "http://183.129.255.66:8480/hls/17/index.m3u8",
-          "score": 0,
-          "error": "timeout",
-          "error_kind": "transient"
         },
         {
           "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16hd",
@@ -2049,15 +2193,15 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
-          "score": 0,
-          "error": "seg0:too_small(170)",
-          "error_kind": "dead"
-        },
-        {
           "url": "http://38.75.136.137:98/gslb/dsdqca/chcjtyyhd.m3u8?auth=test20251009",
           "score": 0,
           "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
+          "score": 0,
+          "error": "seg0:too_small(192)",
           "error_kind": "dead"
         },
         {
@@ -2065,18 +2209,6 @@
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
-        },
-        {
-          "url": "https://cdn.qd.je/163189.php?id=cctv16",
-          "score": 0,
-          "error": "[errno -3] temporary failure in name resolution",
-          "error_kind": "network"
-        },
-        {
-          "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv16",
-          "score": 0,
-          "error": "[errno -3] temporary failure in name resolution",
-          "error_kind": "network"
         }
       ]
     },
@@ -2089,77 +2221,25 @@
           "score": 96,
           "decode_errors": 0,
           "resolution": "1920x1080",
-          "bitrate_kbps": 3236.0,
+          "bitrate_kbps": 3449.0,
           "segments_ok": 2,
           "segments_total": 2,
           "color": {
             "mean_rgb": [
-              108.0,
-              105.6,
-              116.8
+              138.7,
+              69.9,
+              43.4
             ],
-            "lum_mean": 107.6,
-            "lum_std": 50.0,
-            "quant_colors": 379,
+            "lum_mean": 87.5,
+            "lum_std": 54.1,
+            "quant_colors": 328,
             "flag": "ok"
           },
           "frame": null,
           "error": null,
           "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:35:16Z",
-          "elapsed_sec": 31.32
-        },
-        {
-          "channel": "cctv17",
-          "url": "http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 76,
-          "decode_errors": 1,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 9033.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              106.9,
-              102.3,
-              111.9
-            ],
-            "lum_mean": 104.8,
-            "lum_std": 50.5,
-            "quant_colors": 263,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:35:01Z",
-          "elapsed_sec": 14.97
-        },
-        {
-          "channel": "cctv17",
-          "url": "http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 52,
-          "decode_errors": 7,
-          "resolution": "1920x1080",
-          "bitrate_kbps": 7986.0,
-          "segments_ok": 2,
-          "segments_total": 2,
-          "color": {
-            "mean_rgb": [
-              110.2,
-              108.8,
-              119.7
-            ],
-            "lum_mean": 110.5,
-            "lum_std": 49.7,
-            "quant_colors": 389,
-            "flag": "ok"
-          },
-          "frame": null,
-          "error": null,
-          "error_kind": null,
-          "checked_at_utc": "2026-12-01T08:35:01Z",
-          "elapsed_sec": 9.0
+          "checked_at_utc": "2026-12-02T14:57:16Z",
+          "elapsed_sec": 3.42
         }
       ],
       "fallback": [
@@ -2178,8 +2258,8 @@
           "error_kind": "dead"
         },
         {
-          "url": "http://59.39.89.130:60901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 23,
+          "url": "http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 40,
           "error": null,
           "error_kind": null
         },
@@ -2210,20 +2290,32 @@
         {
           "url": "http://173.208.212.130:8181/1080p/cctv17.m3u8",
           "score": 0,
-          "error": "seg0:too_small(172)",
+          "error": "seg0:too_small(192)",
           "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/cctv17hd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://38.75.136.137:98/gslb/dsdqca/fhzwhd.m3u8?auth=test20251009",
+          "score": 0,
+          "error": "NOT_M3U8",
+          "error_kind": "dead"
+        },
+        {
+          "url": "http://59.39.89.130:60901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "score": 23,
+          "error": null,
+          "error_kind": null
         },
         {
           "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8",
           "score": 0,
           "error": "connection",
           "error_kind": "transient"
-        },
-        {
-          "url": "http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "score": 35,
-          "error": "seg1:HTTP 404",
-          "error_kind": "dead"
         }
       ]
     },
