@@ -789,13 +789,6 @@
    "api": "csp_Feiyu"
   },
   {
-   "key": "旺旺影视",
-   "name": "旺旺 • 影视",
-   "type": 3,
-   "api": "csp_Wwys",
-   "ext": "https://vip.wwgz.cn:5200"
-  },
-  {
    "key": "独播影视",
    "name": "独播 • 影视",
    "type": 3,
